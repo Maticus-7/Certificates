@@ -1,127 +1,88 @@
-\documentclass[11pt,a4paper]{moderncv}
-\moderncvstyle{banking}
+\documentclass[11pt,a4paper,sans]{moderncv}
+\moderncvstyle{banking} 
 \moderncvcolor{blue}
-\usepackage[scale=0.75]{geometry}
+
+% Solución de fuentes escalables para evitar el error de font expansion en pdfTeX
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+%\usepackage[expansion=false]{microtype}
+\usepackage[scale=0.82]{geometry}
 \usepackage{hyperref}
-\usepackage{fontawesome5}
 
+\hypersetup{
+	colorlinks=true,
+	urlcolor=color1,
+	linkcolor=color1
+}
 
-% -----------------------------
-% Datos personales
-% -----------------------------
-\name{Matihus}{Molina Larios}
-\address{Lima, Per\'u}{}
+\name{Matihus Alberth}{Molina Larios}
+\address{Lima}{Peru}{}
 \email{matihus.molina@unmsm.edu.pe}
 \social[linkedin]{maticus}
 \social[github]{Maticus-7}
+\extrainfo{\href{https://maticus-7.github.io/Certificates/}{maticus-7.github.io/Certificates}}
+\phone[mobile]{+51 903 003 327}
 
-% -----------------------------
 \begin{document} 
+	
 	\makecvtitle
 	
-	% -----------------------------
-	% Perfil profesional
-	% -----------------------------
-	\section{Professional Profile}
-	\cvitem{}{ I am a final-year mathematics student at National University 	of San Marcos with interest in Ergodic Theory, Mathematical applications 	to health, and Formally verified mathematics. 
-		Recently, I have developed a particular interest in the formalization of mathematics using LEAN4. I am also involved in the preparation of research papers related to machine learning applied to lung cancer and a comparative study of numerical methods for differential equations of Lane-Emden type.
-		My current objective is to strengthen my training in pure and applied mathematics and contribute to the development of the academic community in Peru. After graduating, I aspire to pursue postgraduate studies abroad exploring different areas of mathematics.}
+	\section{Summary}
+	\cvitem{}{Senior Pure Mathematics student ranking \textbf{2nd in cohort} at UNMSM, specializing in Dynamical Systems, Topological Stability, Ergodic Theory, and Numerical Analysis. Experienced in developing computational algorithms in Python, C++, and MATLAB for differential equations, numerical optimization, and scientific computing. Selected globally as a Young Researcher at the 13th Heidelberg Laureate Forum and recipient of national academic merit honors.}
 	
-	% -----------------------------
-	% Educación
-	% -----------------------------
+	
 	\section{Education}
-	\cventry{03/2022 -- 12/2026 (expected)}{B.Sc. Student in Mathematical Sciences}{Universidad Nacional Mayor de San Marcos}{Lima, Per\'u}{}{Cumulative (CGPA): 15.19/20}
-	\cventry{2018 -- 2021}{Graduate , English Program}{Cultural Center LIDEMPER\'U}{Lima, Per\'u}{}{}
+	\cventry{03/2022 -- 12/2026}{Bachelor of Science in Pure Mathematics}{Universidad Nacional Mayor de San Marcos}{Lima, Peru}{}{\textbf{Ranked 2nd in Cohort (Top 10\%)} \textbar{} Cumulative GPA: 15.32/20}
 	
-	% -----------------------------
-	% Idiomas
-	% -----------------------------
-	\section{Languages}
-	\cvitem{Spanish}{Native}
-	\cvitem{English}{Intermediate B1}
-	\cvitem{Portuguese}{Basic A2}
 	
-	% -----------------------------
-	% Proyectos académicos
-	% -----------------------------
-	\section{Academic Projects}
-	\cventry{01/2025 -- 03/2025}{Proyect: ``A First Encounter with Chaotic Dynamical Systems''}{PICV-UNMSM}{}{}{
+	\section{Honors, Awards \& International Mobility}
+	\cventry{09/2026}{13th Heidelberg Laureate Forum}{Selected Young Researcher}{Heidelberg, Germany}{}{Selected through a competitive global process to participate in the forum connecting Fields Medalists, Abel Prize, and Turing Award laureates with young researchers.}
+	
+	\cventry{08/2026}{``Sanmarquinos por el Mundo'' Mobility}{Universidad de Chile}{Santiago, Chile}{}{Awarded full merit scholarship (Ranked 2nd in cohort) for an intensive academic exchange on Global Challenges, Digital Transformation, and Innovation (40 hrs).}
+	
+	\cventry{2025 -- Present}{National Merit Scholarship (Beca Permanencia)}{PRONABEC}{Lima, Peru}{}{Competitive national scholarship awarded by the Peruvian government to undergraduate students demonstrating top-tier academic excellence.}
+	
+	\cventry{2025}{Academic Excellence Award (2nd Rank)}{Faculty of Math Sciences, UNMSM}{Lima, Peru}{}{Official institutional recognition awarded for achieving the 2nd highest cumulative rank in the mathematics department.}
+	
+	
+	\section{Research Experience \& Projects}
+	\cventry{10/2025 -- Present}{Singular Differential Equations \& Topological Stability}{Independent Research}{UNMSM}{Advisor: Dr. R. Benazic}{
 		\begin{itemize}
-			\item Academic advisor: Dr. Jorge L. Crisóstomo
-			\item Study of topological conjugacy between $Q_c$ and the Bernoulli Shift.
-			\item Aplication of concepts from differential equation,funcional analysis,topology,and geometry.
-			\item \href{http://bit.ly/3Hj8NvJ}{Click here}
+			\item Investigated existence and uniqueness extensions for generalized non-homogeneous Lane-Emden singular differential equations via a $3\times3$ first-order ODE system framework.
+			\item Implemented numerical solvers using Finite Volume Methods and the Adomian Decomposition Method (ADM) in Python and MATLAB, comparing numerical accuracy against neural network baselines.
+			\item Formulated theoretical proofs and computational models for presentation at international mathematics conferences.
 	\end{itemize}}
 	
-	\cventry{02/2025 -- 03/2025}{Depression Prediction in University Students}{Course: Mathematics for ML and DS (UNMSM)}{}{}{
+	\cventry{02/2026 -- 03/2026}{Numerical Optimization \& Operator Learning}{SaC$^3$ Summer School}{Virtual}{Advisor: L. Gkimisis}{
 		\begin{itemize}
-			\item Application of probability ,statistics, and ML techniques .
-			\item Supervised modeling using Python and scikit-learn.
-			\item \href{https://github.com/Maticus-7/Mental-Healthy/tree/2bc0dac3f89d9187dfa37b6cd963d69256551167/Depression/University}{Click here}
+			\item Programmed and benchmarked mathematical optimization algorithms and operator learning scripts in Python.
+			\item Documented computational convergence, generated analytical visualizations, and managed open-source code repositories using Git/GitHub for reproducibility.
 	\end{itemize}}
 	
-	\cventry{10/2025 --12/2025}{Numerical solution for differential equations of Lane-Emden type}{Stellar Structure Modeling}{}{}{
+	\cventry{01/2025 -- 03/2025}{Chaotic Dynamical Systems \& Topological Conjugacy}{PICV Research Workshop}{UNMSM}{Advisor: Dr. J. Crisóstomo}{
 		\begin{itemize}
-			\item Analysis of decomposition methods and their differences. 
-			\item Numerical implementation and evaluation of the efficienty of these methods. 
-			\item \href{https://github.com/Maticus-7/lane-emden}{Click here}
+			\item Analyzed topological conjugacy between quadratic map families ($Q_c$) and the Bernoulli shift operator.
+			\item Applied tools from functional analysis, topology, and differential equations to model chaotic orbit dynamics.
 	\end{itemize}}
 	
-	% -----------------------------
-	% Eventos académicos
-	% -----------------------------
-	\section{Academic Events} 
-	%\cventry{August 2025}{PUCP -- Lima}{XXXVIII Colloquium of the Peruvian Mathematical Society}{}{}{Attendance at talks on topology, functional analysis, differential geometry, dynamical systems, and other current research topics. This event provided an excellent opportunity to learn about the work of national and international mathematicians and to engage in discussions with distinguished researchers and professors.}
 	
-	\cventry{October 2025}{UBB- Concepción}{E'(UBB) = 2025}{}{}{My first international academic experience. I greatly enjoyed the city and the opportunity to learn about a different culture. This experience motivated my interest in pursuing a master's degree abroad.}
+	\section{Presentations \& Scientific Events}
+	\cventry{10/2026}{Research Speaker}{Spring School in Dynamical Systems}{Univ. del Bío-Bío, Chile}{}{Delivered oral research presentation on thesis results regarding topological stability in circle dynamics.}
 	
-	\cventry{December 2025}{UNASAM- Huaráz}{VII EICM}{}{}{This was my first experience presenting a research project at an event of this scale. The project presented focused on stellar structure modeling via Lane--Emden type equations.}
+	\cventry{10/2026}{Research Speaker}{X Intl. Multidisciplinary Congress (CIMA X)}{Lima, Peru}{}{Presented research findings on numerical solutions and dynamical systems theory.}
 	
-	\cventry{Febrary 2026}{UNT -- Trujillo}{Summer School and Workshop on Optimization and Operator Learning}{}{}{I participated in this important event organized by SaC$^3$, putting my knowledge of optimization theory and programming to the test, excelling in pre-school.}
-	
-	% -----------------------------
-	% Research interests 
-	% ----------------------------- 
-	\section{Research Interests} \cvitem{Pure Mathematics}{ \begin{itemize} 
-			\item Functional analysis. 
-			\item Ergodic theory. 
-			\item Mathematical foundations of artificial intelligence. 
-			\item Formally Verified Mathematics. 
-			\item Mathematical applications to human health. \end{itemize}}
-	
-	\cvitem{Technologies}{ \begin{itemize} 
-			\item Programming languages: Python, R, MATLAB,LEAN4. 
-			\item Libraries: NumPy,SciPy,Pandas, Scikit-Learn, Matplotlib,PyTorch. 
-			\item Tools: Git, \LaTeX. \end{itemize}}
-	
-	% ------------------------------
-	% Logros
-	% ------------------------------
-	\section{Grants, Distinctions}
-	\cvitem{}{BECA PERMANENCIA 2025 ,PRONABEC}
-	\cvitem{}{Recognition from my faculty for my ACADEMIC EXCELLENCE}  
+	\cventry{12/2025}{Poster Presenter}{VII Intl. Meeting of Math Sciences (IMMS)}{Huaraz, Peru}{}{Presented peer-reviewed poster on finite volume numerical schemes for singular differential equations.}
 	
 	
-	% ----------------------------- 
-	% Extracurricular activities 
-	% -----------------------------
-	\section{Extracurricular Activities} 
-	\cvitem{}{Co-Director of the IEEE CIS UNMSM Project and Investigation area} 
-	\cvitem{}{Former member of the cultural and artistic salsa group SALSUNI UNMSM.} 
-	\cvitem{}{Former member of the university judo team UNMSM}
-	\cvitem{}{Research Trainee of Bildheit}
-	
-	% ----------------------------- 
-	% Certificates 
-	% ----------------------------- 
-	\section{Certificates} 
-	\cvitem{}{ \href{https://maticus-7.github.io/Certificates/}{Certificates of coursework,academic achievements are available in the following repository}.}
+	\section{Technical \& Computational Skills}
+	\cvitem{Programming Languages}{Python, C++, MATLAB, R, LEAN4, SQL, \LaTeX.}
+	\cvitem{Scientific Computing}{NumPy, SciPy, Matplotlib, Pandas, Scikit-Learn, PyTorch.}
+	\cvitem{Tools \& Environments}{Git/GitHub, Linux/Unix, Power BI, Overleaf.}
+	\cvitem{Languages}{Spanish (Native), English (Advanced -- Graduated/Certified from Centro Cultural LIDEMPERÚ), Portuguese (Elementary A2).}
+	\cvitem{Certificates}{\href{https://maticus-7.github.io/Certificates/}{Digital portfolio of certificates and academic achievements available here.}}
 	
 	
-	
-	
-	
-	
+	\section{Leadership \& Academic Activities}
+	\cvitem{2026 -- Present}{\textbf{Director of Research \& Projects}, IEEE Computational Intelligence Society (UNMSM Chapter). Coordinated student initiatives in applied computational mathematics and artificial intelligence.}
 	
 \end{document}

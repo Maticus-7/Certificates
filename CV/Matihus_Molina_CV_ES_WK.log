@@ -1,23 +1,23 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.7.24)  8 SEP 2026 12:42
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.11.29)  30 NOV 2026 20:09
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
 **./Matihus_Molina_CV_ES_WK.tex
 (Matihus_Molina_CV_ES_WK.tex
-LaTeX2e <2026-06-01>
-L3 programming layer <2026-06-18>
+LaTeX2e <2026-11-01>
+L3 programming layer <2026-09-09>
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/moderncv\moderncv.cls
 Document Class: moderncv 2026-06-24 v2.6.1 modern curriculum vitae and letter d
 ocument class
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/base\size11.clo
-File: size11.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+File: size11.clo 2026-06-04 v1.4n Standard LaTeX file (size option)
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
 Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
 \etb@tempcnta=\count276
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/base\ifthen.sty
-Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
+Package: ifthen 2026-06-01 v1.1e Standard LaTeX ifthen package (DPC)
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
 Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
@@ -43,7 +43,7 @@ Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
 ) (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/colortbl\colortbl.sty
 Package: colortbl 2026/05/01 v1.0l Color table columns (DPC)
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
-Package: array 2026/02/24 v2.7b Tabular extension package (FMi)
+Package: array 2026/06/26 v2.7b Tabular extension package (FMi)
 \col@sep=\dimen150
 \ar@mcellbox=\box53
 \extrarowheight=\dimen151
@@ -56,20 +56,20 @@ new hooks used!!
 \minrowclearance=\skip51
 \rownum=\count277
 ) (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
-Package: iftex 2024/12/12 v1.0g TeX engine tests
+Package: iftex 2026/11/17 v1.0h TeX engine tests
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
 \Urlmuskip=\muskip17
 Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
-Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
+Package: fontenc 2026-07-31 v2.2a Standard LaTeX package
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
-Package: graphicx 2026-05-17 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+Package: graphicx 2026-06-26 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
-Package: keyval 2026-05-17 v1.15 key=value parser (DPC)
+Package: keyval 2026-06-01 v1.15 key=value parser (DPC)
 \KV@toks@=\toks18
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
@@ -123,11 +123,11 @@ LaTeX Info: Redefining \addtolength on input line 87.
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xparse\xpars
 e.sty
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.sty
-Package: expl3 2026-06-18 L3 programming layer (loader) 
+Package: expl3 2026-09-09 L3 programming layer (loader) 
 
-(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdf
-tex.def
-File: l3backend-pdftex.def 2026-02-18 L3 backend support: PDF output (pdfTeX)
+(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\l3backend-pdft
+ex.def
+File: l3backend-pdftex.def 2026-09-09 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count281
 ))
 Package: xparse 2025-10-09 L3 Experimental document command parser
@@ -192,7 +192,7 @@ ter style scheme: banking
 Package: tgpagella 2009/09/27 v1.2 TeX Gyre Pagella as default roman family
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
-Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+Package: kvoptions 2026-10-27 v3.17 Key value format for package options (HO)
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
 Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
 )
@@ -215,7 +215,7 @@ awesome
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome6\fontawesom
 e6.sty
-Package: fontawesome6 2025/09/16 v6.7.2-3 Font Awesome 6
+Package: fontawesome6 2026/10/11 v6.7.2-5 Font Awesome 6
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/l3keys2e\l3k
 eys2e.sty
@@ -223,7 +223,7 @@ Package: l3keys2e 2025-10-09 LaTeX2e option processing using LaTeX3 keys
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome6\fontawesom
 e6-generic-helper.sty
-Package: fontawesome6-generic-helper 2025/09/16 v6.7.2-3 non-uTeX helper for fo
+Package: fontawesome6-generic-helper 2026/10/11 v6.7.2-5 non-uTeX helper for fo
 ntawesome6
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome6\fontawesom
@@ -256,9 +256,9 @@ y
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfrcs.
 code.tex
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf\pgf.revision.tex)
-Package: pgfrcs 2025-08-29 v3.1.11a (3.1.11a)
+Package: pgfrcs 2026-08-01 v3.1.12 (3.1.12)
 ))
-Package: pgf 2025-08-29 v3.1.11a (3.1.11a)
+Package: pgf 2026-08-01 v3.1.12 (3.1.12)
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgfcore.
 sty
@@ -266,7 +266,7 @@ sty
 sty
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
 s.code.tex
-Package: pgfsys 2025-08-29 v3.1.11a (3.1.11a)
+Package: pgfsys 2026-08-01 v3.1.12 (3.1.12)
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys
 .code.tex
@@ -300,31 +300,31 @@ libraryfiltered.code.tex
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgf.c
 fg
-File: pgf.cfg 2025-08-29 v3.1.11a (3.1.11a)
+File: pgf.cfg 2026-08-01 v3.1.12 (3.1.12)
 )
 Driver file for pgf: pgfsys-pdftex.def
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
 s-pdftex.def
-File: pgfsys-pdftex.def 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfsys-pdftex.def 2026-08-01 v3.1.12 (3.1.12)
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
 s-common-pdf.def
-File: pgfsys-common-pdf.def 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfsys-common-pdf.def 2026-08-01 v3.1.12 (3.1.12)
 )))
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
 ssoftpath.code.tex
-File: pgfsyssoftpath.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfsyssoftpath.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgfsyssoftpath@smallbuffer@items=\count295
 \pgfsyssoftpath@bigbuffer@items=\count296
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
 sprotocol.code.tex
-File: pgfsysprotocol.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfsysprotocol.code.tex 2026-08-01 v3.1.12 (3.1.12)
 ))
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 e.code.tex
-Package: pgfcore 2025-08-29 v3.1.11a (3.1.11a)
+Package: pgfcore 2026-08-01 v3.1.12 (3.1.12)
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code
 .tex
@@ -367,7 +367,7 @@ code.tex)
 tex)
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 epoints.code.tex
-File: pgfcorepoints.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcorepoints.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@picminx=\dimen170
 \pgf@picmaxx=\dimen171
 \pgf@picminy=\dimen172
@@ -390,19 +390,19 @@ File: t1qpl.fd 2009/09/25 v1.2 font definition file for T1/qpl
 ))
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 epathconstruct.code.tex
-File: pgfcorepathconstruct.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcorepathconstruct.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@path@lastx=\dimen184
 \pgf@path@lasty=\dimen185
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 epathusage.code.tex
-File: pgfcorepathusage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcorepathusage.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@shorten@end@additional=\dimen186
 \pgf@shorten@start@additional=\dimen187
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 escopes.code.tex
-File: pgfcorescopes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcorescopes.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgfpic=\box58
 \pgf@hbox=\box59
 \pgf@layerbox@main=\box60
@@ -410,83 +410,83 @@ File: pgfcorescopes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 egraphicstate.code.tex
-File: pgfcoregraphicstate.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcoregraphicstate.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgflinewidth=\dimen188
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 etransformations.code.tex
-File: pgfcoretransformations.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcoretransformations.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@pt@x=\dimen189
 \pgf@pt@y=\dimen190
 \pgf@pt@temp=\dimen191
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 equick.code.tex
-File: pgfcorequick.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcorequick.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 eobjects.code.tex
-File: pgfcoreobjects.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcoreobjects.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 epathprocessing.code.tex
-File: pgfcorepathprocessing.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcorepathprocessing.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 earrows.code.tex
-File: pgfcorearrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcorearrows.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgfarrowsep=\dimen192
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 eshade.code.tex
-File: pgfcoreshade.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcoreshade.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@max=\dimen193
 \pgf@sys@shading@range@num=\count300
 \pgf@shadingcount=\count301
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 eimage.code.tex
-File: pgfcoreimage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcoreimage.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 eexternal.code.tex
-File: pgfcoreexternal.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcoreexternal.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgfexternal@startupbox=\box61
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 elayers.code.tex
-File: pgfcorelayers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcorelayers.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 etransparency.code.tex
-File: pgfcoretransparency.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcoretransparency.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 epatterns.code.tex
-File: pgfcorepatterns.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcorepatterns.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 erdf.code.tex
-File: pgfcorerdf.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcorerdf.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )))
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
 shapes.code.tex
-File: pgfmoduleshapes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfmoduleshapes.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgfnodeparttextbox=\box62
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
 plot.code.tex
-File: pgfmoduleplot.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfmoduleplot.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfco
 mp-version-0-65.sty
-Package: pgfcomp-version-0-65 2025-08-29 v3.1.11a (3.1.11a)
+Package: pgfcomp-version-0-65 2026-08-01 v3.1.12 (3.1.12)
 \pgf@nodesepstart=\dimen194
 \pgf@nodesepend=\dimen195
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfco
 mp-version-1-18.sty
-Package: pgfcomp-version-1-18 2025-08-29 v3.1.11a (3.1.11a)
+Package: pgfcomp-version-1-18 2026-08-01 v3.1.12 (3.1.12)
 ))
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgffor.st
 y
@@ -499,7 +499,7 @@ ty
 .tex))
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgffor.
 code.tex
-Package: pgffor 2025-08-29 v3.1.11a (3.1.11a)
+Package: pgffor 2026-08-01 v3.1.12 (3.1.12)
 \pgffor@iter=\dimen196
 \pgffor@skip=\dimen197
 \pgffor@stack=\toks32
@@ -507,11 +507,11 @@ Package: pgffor 2025-08-29 v3.1.11a (3.1.11a)
 ))
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z\tikz.code.tex
-Package: tikz 2025-08-29 v3.1.11a (3.1.11a)
+Package: tikz 2026-08-01 v3.1.12 (3.1.12)
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibr
 aryplothandlers.code.tex
-File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgflibraryplothandlers.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@plot@mark@count=\count302
 \pgfplotmarksize=\dimen198
 )
@@ -534,7 +534,7 @@ File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
 matrix.code.tex
-File: pgfmodulematrix.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfmodulematrix.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgfmatrixcurrentrow=\count307
 \pgfmatrixcurrentcolumn=\count308
 \pgf@matrix@numberofcolumns=\count309
@@ -543,11 +543,11 @@ File: pgfmodulematrix.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibrarytopaths.code.tex
-File: tikzlibrarytopaths.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: tikzlibrarytopaths.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )))
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibrarybabel.code.tex
-File: tikzlibrarybabel.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: tikzlibrarybabel.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )))
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/moderncv\moderncvheadii
 i.sty
@@ -617,10 +617,10 @@ Package: moderncvcolorblue 2026-06-24 v2.6.1 modern curriculum vitae and letter
  color scheme: blue
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
-Package: geometry 2026/03/07 v6.0 Page Geometry
+Package: geometry 2026/11/15 v6.2 Page Geometry
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
-Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+Package: ifvtex 2026/10/27 v1.7 ifvtex compatibility package
 )
 \Gm@cnth=\count313
 \Gm@cntv=\count314
@@ -637,7 +637,7 @@ Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg))
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
-Package: hyperref 2026-06-17 v7.01r Hypertext links for LaTeX
+Package: hyperref 2026-11-03 v7.01t Hypertext links for LaTeX
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefine
 keys.sty
@@ -649,7 +649,7 @@ Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds
 .sty
-Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+Package: pdftexcmds 2026-10-28 v0.34 Utility functions of pdfTeX for LuaTeX (HO
 )
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.s
@@ -663,15 +663,15 @@ Package pdftexcmds Info: \pdfdraftmode found.
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
 Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
 )
-(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
-Package: nameref 2026-01-29 v2.58 Cross-referencing by name of section
+(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/nameref\nameref.sty
+Package: nameref 2026-11-03 v2.60 Cross-referencing by name of section
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
 Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettit
 lestring.sty
-Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+Package: gettitlestring 2026/10/27 v1.6a Cleanup title references (HO)
 )
 \c@section@level=\count316
 )
@@ -684,7 +684,7 @@ Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
 \Hy@linkcounter=\count317
 \Hy@pagecounter=\count318
  (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
-File: pd1enc.def 2026-06-17 v7.01r Hyperref: PDFDocEncoding definition (HO)
+File: pd1enc.def 2026-11-03 v7.01t Hyperref: PDFDocEncoding definition (HO)
 Now handling font encoding PD1 ...
 ... no UTF-8 mapping file for font encoding PD1
 ) (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
@@ -692,7 +692,7 @@ Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
 )
 \Hy@SavedSpaceFactor=\count319
  (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def
-File: puenc.def 2026-06-17 v7.01r Hyperref: PDF Unicode definition (HO)
+File: puenc.def 2026-11-03 v7.01t Hyperref: PDF Unicode definition (HO)
 Now handling font encoding PU ...
 ... no UTF-8 mapping file for font encoding PU
 )
@@ -735,7 +735,7 @@ Package hyperref Warning: Option `pdfpagelabels' is turned off
 )
 Package hyperref Info: Driver (autodetected): hpdftex.
  (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
-File: hpdftex.def 2026-06-17 v7.01r Hyperref driver for pdfTeX
+File: hpdftex.def 2026-11-03 v7.01t Hyperref driver for pdfTeX
 \Fld@listcount=\count324
 \c@bookmark@seq@number=\count325
 
@@ -752,30 +752,30 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 )
 \Hy@SectionHShift=\skip106
 )
-Package hyperref Info: Option `colorlinks' set `true' on input line 13.
-Package hyperref Info: Option `breaklinks' set `true' on input line 22.
-Package hyperref Info: Option `bookmarksopen' set `true' on input line 22.
+Package hyperref Info: Option `colorlinks' set `true' on input line 21.
+Package hyperref Info: Option `breaklinks' set `true' on input line 39.
+Package hyperref Info: Option `bookmarksopen' set `true' on input line 39.
  (Matihus_Molina_CV_ES_WK.aux)
 \openout1 = `Matihus_Molina_CV_ES_WK.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 22.
-LaTeX Font Info:    ... okay on input line 22.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 22.
-LaTeX Font Info:    ... okay on input line 22.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 22.
-LaTeX Font Info:    ... okay on input line 22.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 22.
-LaTeX Font Info:    ... okay on input line 22.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 22.
-LaTeX Font Info:    ... okay on input line 22.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 22.
-LaTeX Font Info:    ... okay on input line 22.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 22.
-LaTeX Font Info:    ... okay on input line 22.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 22.
-LaTeX Font Info:    ... okay on input line 22.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 22.
-LaTeX Font Info:    ... okay on input line 22.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 39.
+LaTeX Font Info:    ... okay on input line 39.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 39.
+LaTeX Font Info:    ... okay on input line 39.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 39.
+LaTeX Font Info:    ... okay on input line 39.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 39.
+LaTeX Font Info:    ... okay on input line 39.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 39.
+LaTeX Font Info:    ... okay on input line 39.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 39.
+LaTeX Font Info:    ... okay on input line 39.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 39.
+LaTeX Font Info:    ... okay on input line 39.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 39.
+LaTeX Font Info:    ... okay on input line 39.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 39.
+LaTeX Font Info:    ... okay on input line 39.
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mk
 ii
@@ -802,13 +802,13 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 fg
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
-LaTeX Info: Redefining \microtypecontext on input line 22.
-Package microtype Info: Applying patch `item' on input line 22.
-Package microtype Info: Applying patch `toc' on input line 22.
-Package microtype Info: Applying patch `eqnum' on input line 22.
-Package microtype Info: Applying patch `footnote' on input line 22.
-Package microtype Info: Applying patch `verbatim' on input line 22.
-LaTeX Info: Redefining \microtypesetup on input line 22.
+LaTeX Info: Redefining \microtypecontext on input line 39.
+Package microtype Info: Applying patch `item' on input line 39.
+Package microtype Info: Applying patch `toc' on input line 39.
+Package microtype Info: Applying patch `eqnum' on input line 39.
+Package microtype Info: Applying patch `footnote' on input line 39.
+Package microtype Info: Applying patch `verbatim' on input line 39.
+LaTeX Info: Redefining \microtypesetup on input line 39.
 Package microtype Info: Generating PDF output.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
@@ -857,78 +857,79 @@ File: mt-ppl.cfg 2005/11/16 v1.6 microtype config. file: Palatino (RS)
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-Package hyperref Info: Link coloring ON on input line 22.
+Package hyperref Info: Link coloring ON on input line 39.
 (Matihus_Molina_CV_ES_WK.out) (Matihus_Molina_CV_ES_WK.out)
 \@outlinefile=\write4
 \openout4 = `Matihus_Molina_CV_ES_WK.out'.
 
+\pagenumberwidth=\skip107
 LaTeX Font Info:    Trying to load font information for U+fontawesome6free3 on 
-input line 23.
+input line 41.
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome6\ufontaweso
 me6free3.fd)
-LaTeX Font Info:    Trying to load font information for TS1+qpl on input line 2
-3.
+LaTeX Font Info:    Trying to load font information for TS1+qpl on input line 4
+1.
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/tex-gyre\ts1qpl.fd
 File: ts1qpl.fd 2009/09/25 v1.2 font definition file for TS1/qpl
 )
 LaTeX Font Info:    Trying to load font information for U+fontawesome6brands1 o
-n input line 23.
+n input line 41.
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome6\ufontaweso
 me6brands1.fd)
 LaTeX Font Info:    Font shape `U/fontawesome6brands1/solid/n' in size <10> not
  available
 (Font)              Font shape `U/fontawesome6brands1/regular/n' tried instead 
-on input line 23.
+on input line 41.
 LaTeX Font Info:    Trying to load font information for U+fontawesome6brands0 o
-n input line 23.
+n input line 41.
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome6\ufontaweso
 me6brands0.fd)
 LaTeX Font Info:    Font shape `U/fontawesome6brands0/solid/n' in size <10> not
  available
 (Font)              Font shape `U/fontawesome6brands0/regular/n' tried instead 
-on input line 23.
+on input line 41.
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg
 File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
 (RS)
 )
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <10.95> on input line 23.
+(Font)              <10.95> on input line 41.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <8> on input line 23.
+(Font)              <8> on input line 41.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <6> on input line 23.
+(Font)              <6> on input line 41.
 
 [1
 
 {C:/Users/Matiu/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/Mati
 u/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/tex-gyre/q-ec.enc}{C:/Users/Mat
-iu/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome6/fa6free3.enc}{C:/
-Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/tex-gyre/q-ts1.enc}{C
-:/Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome6/fa6fre
-e1.enc}{C:/Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesom
-e6/fa6brands1.enc}{C:/Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/enc/dvips
-/fontawesome6/fa6brands0.enc}] [2] (Matihus_Molina_CV_ES_WK.aux)
+iu/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome6/fa6free3_solid.en
+c}{C:/Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/tex-gyre/q-ts1.
+enc}{C:/Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome6/
+fa6free1_regular.enc}{C:/Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/enc/dv
+ips/fontawesome6/fa6brands1.enc}{C:/Users/Matiu/AppData/Local/Programs/MiKTeX/f
+onts/enc/dvips/fontawesome6/fa6brands0.enc}] [2] (Matihus_Molina_CV_ES_WK.aux)
  ***********
-LaTeX2e <2026-06-01>
-L3 programming layer <2026-06-18>
+LaTeX2e <2026-11-01>
+L3 programming layer <2026-09-09>
  ***********
 Package rerunfilecheck Info: File `Matihus_Molina_CV_ES_WK.out' has not changed
 .
 (rerunfilecheck)             Checksum: D58F0974675AB845F865545B16F42B51;1522.
  ) 
 Here is how much of TeX's memory you used:
- 27138 strings out of 467509
- 533677 string characters out of 5408773
- 940154 words of memory out of 5000000
- 55879 multiletter control sequences out of 15000+600000
- 672635 words of font info for 105 fonts, out of 8000000 for 9000
+ 27388 strings out of 467309
+ 540344 string characters out of 5402792
+ 946851 words of memory out of 5000000
+ 56327 multiletter control sequences out of 15000+600000
+ 673464 words of font info for 106 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 129i,11n,136p,1022b,460s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 137i,12n,136p,1022b,463s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/type1/public/fontawesome6
 /FontAwesome6Brands-Regular.pfb><C:/Users/Matiu/AppData/Local/Programs/MiKTeX/f
 onts/type1/public/fontawesome6/FontAwesome6Free-Regular.pfb><C:/Users/Matiu/App
@@ -938,9 +939,9 @@ s/cm/cmr8.pfb><C:/Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/type1/public/
 tex-gyre/qplb.pfb><C:/Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/type1/pub
 lic/tex-gyre/qplr.pfb><C:/Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/type1
 /public/tex-gyre/qplri.pfb>
-Output written on Matihus_Molina_CV_ES_WK.pdf (2 pages, 251666 bytes).
+Output written on Matihus_Molina_CV_ES_WK.pdf (2 pages, 250332 bytes).
 PDF statistics:
- 115 PDF objects out of 1000 (max. 8388607)
+ 116 PDF objects out of 1000 (max. 8388607)
  12 named destinations out of 1000 (max. 500000)
  28245 words of extra memory for PDF output out of 29859 (max. 10000000)
 

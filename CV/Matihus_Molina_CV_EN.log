@@ -1,23 +1,23 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.6.16)  18 JUN 2026 09:07
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.11.29)  30 NOV 2026 20:28
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
 **./Matihus_Molina_CV_EN.tex
 (Matihus_Molina_CV_EN.tex
-LaTeX2e <2026-06-01>
-L3 programming layer <2026-05-26>
+LaTeX2e <2026-11-01>
+L3 programming layer <2026-09-09>
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/moderncv\moderncv.cls
-Document Class: moderncv 2026-01-31 v2.5.1 modern curriculum vitae and letter d
+Document Class: moderncv 2026-06-24 v2.6.1 modern curriculum vitae and letter d
 ocument class
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/base\size11.clo
-File: size11.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+File: size11.clo 2026-06-04 v1.4n Standard LaTeX file (size option)
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
 Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
 \etb@tempcnta=\count276
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/base\ifthen.sty
-Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
+Package: ifthen 2026-06-01 v1.1e Standard LaTeX ifthen package (DPC)
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
 Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
@@ -43,7 +43,7 @@ Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
 ) (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/colortbl\colortbl.sty
 Package: colortbl 2026/05/01 v1.0l Color table columns (DPC)
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
-Package: array 2026/02/24 v2.7b Tabular extension package (FMi)
+Package: array 2026/06/26 v2.7b Tabular extension package (FMi)
 \col@sep=\dimen150
 \ar@mcellbox=\box53
 \extrarowheight=\dimen151
@@ -56,20 +56,20 @@ new hooks used!!
 \minrowclearance=\skip51
 \rownum=\count277
 ) (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
-Package: iftex 2024/12/12 v1.0g TeX engine tests
+Package: iftex 2026/11/17 v1.0h TeX engine tests
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
 \Urlmuskip=\muskip17
 Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
-Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
+Package: fontenc 2026-07-31 v2.2a Standard LaTeX package
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
-Package: graphicx 2026-05-17 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+Package: graphicx 2026-06-26 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
-Package: keyval 2026-05-17 v1.15 key=value parser (DPC)
+Package: keyval 2026-06-01 v1.15 key=value parser (DPC)
 \KV@toks@=\toks18
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
@@ -123,11 +123,11 @@ LaTeX Info: Redefining \addtolength on input line 87.
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xparse\xpars
 e.sty
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.sty
-Package: expl3 2026-05-26 L3 programming layer (loader) 
+Package: expl3 2026-09-09 L3 programming layer (loader) 
 
-(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdf
-tex.def
-File: l3backend-pdftex.def 2026-02-18 L3 backend support: PDF output (pdfTeX)
+(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\l3backend-pdft
+ex.def
+File: l3backend-pdftex.def 2026-09-09 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count281
 ))
 Package: xparse 2025-10-09 L3 Experimental document command parser
@@ -164,12 +164,12 @@ LaTeX Info: Redefining \microtypesetup on input line 3065.
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/moderncv\moderncvcollec
 tion.sty
-Package: moderncvcollection 2026-01-31 v2.5.1 moderncv collections
+Package: moderncvcollection 2026-06-24 v2.6.1 moderncv collections
 \c@collection@iterator=\count284
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/moderncv\moderncvcompat
 ibility.sty
-Package: moderncvcompatibility 2026-01-31 v2.5.1 modern curriculum vitae and le
+Package: moderncvcompatibility 2026-06-24 v2.6.1 modern curriculum vitae and le
 tter compatibility patches
 )
 \c@collection@phones@count=\count285
@@ -185,14 +185,14 @@ tter compatibility patches
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/moderncv\moderncvstyleb
 anking.sty
-Package: moderncvstylebanking 2026-01-31 v2.5.1 modern curriculum vitae and let
+Package: moderncvstylebanking 2026-06-24 v2.6.1 modern curriculum vitae and let
 ter style scheme: banking
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/tex-gyre\tgpagella.sty
 Package: tgpagella 2009/09/27 v1.2 TeX Gyre Pagella as default roman family
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
-Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+Package: kvoptions 2026-10-27 v3.17 Key value format for package options (HO)
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
 Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
 )
@@ -201,7 +201,7 @@ Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
 )))
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/moderncv\moderncviconss
 ymbols.sty
-Package: moderncviconssymbols 2026-01-31 v2.5.1 modern curriculum vitae icons s
+Package: moderncviconssymbols 2026-06-24 v2.6.1 modern curriculum vitae icons s
 elector
 
 
@@ -210,32 +210,32 @@ moderncv: academicons requires XeTeX/LuaTeX to work. Using alternatives.
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/moderncv\moderncviconsa
 wesome.sty
-Package: moderncviconsawesome 2026-01-31 v2.5.1 modern curriculum vitae icons: 
+Package: moderncviconsawesome 2026-06-24 v2.6.1 modern curriculum vitae icons: 
 awesome
 
-(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome5\fontawesom
-e5.sty
-Package: fontawesome5 2022/05/02 v5.15.4 Font Awesome 5
+(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome6\fontawesom
+e6.sty
+Package: fontawesome6 2026/10/11 v6.7.2-5 Font Awesome 6
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/l3keys2e\l3k
 eys2e.sty
 Package: l3keys2e 2025-10-09 LaTeX2e option processing using LaTeX3 keys
 )
-(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome5\fontawesom
-e5-generic-helper.sty
-Package: fontawesome5-generic-helper 2022/05/02 v5.15.4 non-uTeX helper for fon
-tawesome5
+(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome6\fontawesom
+e6-generic-helper.sty
+Package: fontawesome6-generic-helper 2026/10/11 v6.7.2-5 non-uTeX helper for fo
+ntawesome6
 
-(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome5\fontawesom
-e5-mapping.def)))
+(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome6\fontawesom
+e6-mapping.def)))
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/moderncv\moderncvcolors
 .sty
-Package: moderncvcolors 2026-01-31 v2.5.1 modern curriculum vitae and letter ba
+Package: moderncvcolors 2026-06-24 v2.6.1 modern curriculum vitae and letter ba
 se colors
 ))
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/moderncv\moderncviconst
 ikz.sty
-Package: moderncviconstikz 2026-01-31 v2.5.1 modern curriculum vitae and letter
+Package: moderncviconstikz 2026-06-24 v2.6.1 modern curriculum vitae and letter
  icons: tickz
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/pgf/frontendlayer\tikz.
@@ -256,9 +256,9 @@ y
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfrcs.
 code.tex
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf\pgf.revision.tex)
-Package: pgfrcs 2025-08-29 v3.1.11a (3.1.11a)
+Package: pgfrcs 2026-08-01 v3.1.12 (3.1.12)
 ))
-Package: pgf 2025-08-29 v3.1.11a (3.1.11a)
+Package: pgf 2026-08-01 v3.1.12 (3.1.12)
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgfcore.
 sty
@@ -266,7 +266,7 @@ sty
 sty
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
 s.code.tex
-Package: pgfsys 2025-08-29 v3.1.11a (3.1.11a)
+Package: pgfsys 2026-08-01 v3.1.12 (3.1.12)
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys
 .code.tex
@@ -300,31 +300,31 @@ libraryfiltered.code.tex
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgf.c
 fg
-File: pgf.cfg 2025-08-29 v3.1.11a (3.1.11a)
+File: pgf.cfg 2026-08-01 v3.1.12 (3.1.12)
 )
 Driver file for pgf: pgfsys-pdftex.def
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
 s-pdftex.def
-File: pgfsys-pdftex.def 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfsys-pdftex.def 2026-08-01 v3.1.12 (3.1.12)
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
 s-common-pdf.def
-File: pgfsys-common-pdf.def 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfsys-common-pdf.def 2026-08-01 v3.1.12 (3.1.12)
 )))
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
 ssoftpath.code.tex
-File: pgfsyssoftpath.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfsyssoftpath.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgfsyssoftpath@smallbuffer@items=\count295
 \pgfsyssoftpath@bigbuffer@items=\count296
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
 sprotocol.code.tex
-File: pgfsysprotocol.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfsysprotocol.code.tex 2026-08-01 v3.1.12 (3.1.12)
 ))
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 e.code.tex
-Package: pgfcore 2025-08-29 v3.1.11a (3.1.11a)
+Package: pgfcore 2026-08-01 v3.1.12 (3.1.12)
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code
 .tex
@@ -367,7 +367,7 @@ code.tex)
 tex)
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 epoints.code.tex
-File: pgfcorepoints.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcorepoints.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@picminx=\dimen170
 \pgf@picmaxx=\dimen171
 \pgf@picminy=\dimen172
@@ -390,19 +390,19 @@ File: t1qpl.fd 2009/09/25 v1.2 font definition file for T1/qpl
 ))
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 epathconstruct.code.tex
-File: pgfcorepathconstruct.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcorepathconstruct.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@path@lastx=\dimen184
 \pgf@path@lasty=\dimen185
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 epathusage.code.tex
-File: pgfcorepathusage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcorepathusage.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@shorten@end@additional=\dimen186
 \pgf@shorten@start@additional=\dimen187
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 escopes.code.tex
-File: pgfcorescopes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcorescopes.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgfpic=\box58
 \pgf@hbox=\box59
 \pgf@layerbox@main=\box60
@@ -410,83 +410,83 @@ File: pgfcorescopes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 egraphicstate.code.tex
-File: pgfcoregraphicstate.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcoregraphicstate.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgflinewidth=\dimen188
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 etransformations.code.tex
-File: pgfcoretransformations.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcoretransformations.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@pt@x=\dimen189
 \pgf@pt@y=\dimen190
 \pgf@pt@temp=\dimen191
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 equick.code.tex
-File: pgfcorequick.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcorequick.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 eobjects.code.tex
-File: pgfcoreobjects.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcoreobjects.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 epathprocessing.code.tex
-File: pgfcorepathprocessing.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcorepathprocessing.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 earrows.code.tex
-File: pgfcorearrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcorearrows.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgfarrowsep=\dimen192
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 eshade.code.tex
-File: pgfcoreshade.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcoreshade.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@max=\dimen193
 \pgf@sys@shading@range@num=\count300
 \pgf@shadingcount=\count301
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 eimage.code.tex
-File: pgfcoreimage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcoreimage.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 eexternal.code.tex
-File: pgfcoreexternal.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcoreexternal.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgfexternal@startupbox=\box61
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 elayers.code.tex
-File: pgfcorelayers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcorelayers.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 etransparency.code.tex
-File: pgfcoretransparency.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcoretransparency.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 epatterns.code.tex
-File: pgfcorepatterns.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcorepatterns.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 erdf.code.tex
-File: pgfcorerdf.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfcorerdf.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )))
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
 shapes.code.tex
-File: pgfmoduleshapes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfmoduleshapes.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgfnodeparttextbox=\box62
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
 plot.code.tex
-File: pgfmoduleplot.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfmoduleplot.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfco
 mp-version-0-65.sty
-Package: pgfcomp-version-0-65 2025-08-29 v3.1.11a (3.1.11a)
+Package: pgfcomp-version-0-65 2026-08-01 v3.1.12 (3.1.12)
 \pgf@nodesepstart=\dimen194
 \pgf@nodesepend=\dimen195
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfco
 mp-version-1-18.sty
-Package: pgfcomp-version-1-18 2025-08-29 v3.1.11a (3.1.11a)
+Package: pgfcomp-version-1-18 2026-08-01 v3.1.12 (3.1.12)
 ))
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgffor.st
 y
@@ -499,7 +499,7 @@ ty
 .tex))
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgffor.
 code.tex
-Package: pgffor 2025-08-29 v3.1.11a (3.1.11a)
+Package: pgffor 2026-08-01 v3.1.12 (3.1.12)
 \pgffor@iter=\dimen196
 \pgffor@skip=\dimen197
 \pgffor@stack=\toks32
@@ -507,11 +507,11 @@ Package: pgffor 2025-08-29 v3.1.11a (3.1.11a)
 ))
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z\tikz.code.tex
-Package: tikz 2025-08-29 v3.1.11a (3.1.11a)
+Package: tikz 2026-08-01 v3.1.12 (3.1.12)
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibr
 aryplothandlers.code.tex
-File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgflibraryplothandlers.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@plot@mark@count=\count302
 \pgfplotmarksize=\dimen198
 )
@@ -534,7 +534,7 @@ File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
 matrix.code.tex
-File: pgfmodulematrix.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: pgfmodulematrix.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgfmatrixcurrentrow=\count307
 \pgfmatrixcurrentcolumn=\count308
 \pgf@matrix@numberofcolumns=\count309
@@ -543,15 +543,15 @@ File: pgfmodulematrix.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibrarytopaths.code.tex
-File: tikzlibrarytopaths.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: tikzlibrarytopaths.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )))
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibrarybabel.code.tex
-File: tikzlibrarybabel.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+File: tikzlibrarybabel.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )))
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/moderncv\moderncvheadii
 i.sty
-Package: moderncvheadiii 2026-01-31 v2.5.1 modern curriculum vitae and letter h
+Package: moderncvheadiii 2026-06-24 v2.6.1 modern curriculum vitae and letter h
 eader variant: 3
 \makeheaddetailsbox=\box67
 \makeheaddetailstempbox=\box68
@@ -561,12 +561,12 @@ eader variant: 3
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/moderncv\moderncvbodyii
 i.sty
-Package: moderncvbodyiii 2026-01-31 v2.5.1 modern curriculum vitae and letter b
+Package: moderncvbodyiii 2026-06-24 v2.6.1 modern curriculum vitae and letter b
 ody variant: 3
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/moderncv\moderncvskillm
 atrix.sty
-Package: moderncvskillmatrix 2026-01-31 v2.5.1 modern curriculum vitae and lett
+Package: moderncvskillmatrix 2026-06-24 v2.6.1 modern curriculum vitae and lett
 er skill matrix
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/multirow\multirow.sty
@@ -576,32 +576,8 @@ Package: multirow 2024/11/12 v2.9 Span multiple rows of a table
 \multirow@dima=\skip79
 \bigstrutjot=\dimen263
 )
-(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/arydshln\arydshln.sty
-Package: arydshln 2019/02/21 v1.76 
-\dashlinedash=\dimen264
-\dashlinegap=\dimen265
-\adl@box=\box69
-\adl@height=\dimen266
-\adl@heightsave=\dimen267
-\adl@depth=\dimen268
-\adl@depthsave=\dimen269
-\adl@finaldepth=\dimen270
-\adl@columns=\count312
-\adl@ncol=\count313
-\adl@currentcolumn=\count314
-\adl@currentcolumnsave=\count315
-\adl@totalheight=\count316
-\adl@totalheightsave=\count317
-\adl@dash=\count318
-\adl@gap=\count319
-\adl@cla=\count320
-\adl@clb=\count321
-\adl@everyvbox=\toks34
-\adl@LTpagetotal=\dimen271
-)
-==> First Aid for arydshln.sty applied!
 \cvSkill@ShapeSize=\skip80
-\my@repeat@count=\count322
+\my@repeat@count=\count312
 \cvskill@width=\skip81
 \cvskill@descriptorwidth=\skip82
 \cvskill@experiencewidth=\skip83
@@ -623,45 +599,83 @@ Package: arydshln 2019/02/21 v1.76
 \doubleitemcolumnwidth=\skip98
 \tripleitemcolumnwidth=\skip99
 \listitemsymbolwidth=\skip100
-LaTeX Font Info:    Trying to load font information for U+fontawesomefree0 on i
-nput line 89.
+LaTeX Font Info:    Trying to load font information for U+fontawesome6free1 on 
+input line 89.
 
-(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome5\ufontaweso
-mefree0.fd)
+(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome6\ufontaweso
+me6free1.fd)
 \listitemcolumnwidth=\skip101
 \listdoubleitemcolumnwidth=\skip102
 \listitemsymbolspace=\skip103
-\cvitemwithcommentmainbox=\box70
+\cvitemwithcommentmainbox=\box69
 \cvitemwithcommentmainlength=\skip104
 \cvitemwithcommentcommentlength=\skip105
 ))
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/moderncv\moderncvcolorb
 lue.sty
-Package: moderncvcolorblue 2026-01-31 v2.5.1 modern curriculum vitae and letter
+Package: moderncvcolorblue 2026-06-24 v2.6.1 modern curriculum vitae and letter
  color scheme: blue
 )
+(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
+Package: fontenc 2026-07-31 v2.2a Standard LaTeX package
+)
+(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/lm\lmodern.sty
+Package: lmodern 2015/05/01 v1.6.1 Latin Modern Fonts
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> OT1/lmr/m/n on input line 22.
+LaTeX Font Info:    Overwriting symbol font `letters' in version `normal'
+(Font)                  OML/cmm/m/it --> OML/lmm/m/it on input line 23.
+LaTeX Font Info:    Overwriting symbol font `symbols' in version `normal'
+(Font)                  OMS/cmsy/m/n --> OMS/lmsy/m/n on input line 24.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `normal'
+(Font)                  OMX/cmex/m/n --> OMX/lmex/m/n on input line 25.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> OT1/lmr/bx/n on input line 26.
+LaTeX Font Info:    Overwriting symbol font `letters' in version `bold'
+(Font)                  OML/cmm/b/it --> OML/lmm/b/it on input line 27.
+LaTeX Font Info:    Overwriting symbol font `symbols' in version `bold'
+(Font)                  OMS/cmsy/b/n --> OMS/lmsy/b/n on input line 28.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `bold'
+(Font)                  OMX/cmex/m/n --> OMX/lmex/m/n on input line 29.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> OT1/lmr/bx/n on input line 31.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/cmss/m/n --> OT1/lmss/m/n on input line 32.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> OT1/lmr/m/it on input line 33.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/cmtt/m/n --> OT1/lmtt/m/n on input line 34.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
+(Font)                  OT1/cmr/bx/n --> OT1/lmr/bx/n on input line 35.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/cmss/bx/n --> OT1/lmss/bx/n on input line 36.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> OT1/lmr/bx/it on input line 37.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/cmtt/m/n --> OT1/lmtt/m/n on input line 38.
+)
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
-Package: geometry 2026/03/07 v6.0 Page Geometry
+Package: geometry 2026/11/15 v6.2 Page Geometry
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
-Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+Package: ifvtex 2026/10/27 v1.7 ifvtex compatibility package
 )
-\Gm@cnth=\count323
-\Gm@cntv=\count324
-\c@Gm@tempcnt=\count325
-\Gm@bindingoffset=\dimen272
-\Gm@wd@mp=\dimen273
-\Gm@odd@mp=\dimen274
-\Gm@even@mp=\dimen275
-\Gm@layoutwidth=\dimen276
-\Gm@layoutheight=\dimen277
-\Gm@layouthoffset=\dimen278
-\Gm@layoutvoffset=\dimen279
-\Gm@dimlist=\toks35
+\Gm@cnth=\count313
+\Gm@cntv=\count314
+\c@Gm@tempcnt=\count315
+\Gm@bindingoffset=\dimen264
+\Gm@wd@mp=\dimen265
+\Gm@odd@mp=\dimen266
+\Gm@even@mp=\dimen267
+\Gm@layoutwidth=\dimen268
+\Gm@layoutheight=\dimen269
+\Gm@layouthoffset=\dimen270
+\Gm@layoutvoffset=\dimen271
+\Gm@dimlist=\toks34
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg))
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
-Package: hyperref 2026-04-24 v7.01q Hypertext links for LaTeX
+Package: hyperref 2026-11-03 v7.01t Hypertext links for LaTeX
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefine
 keys.sty
@@ -673,7 +687,7 @@ Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds
 .sty
-Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+Package: pdftexcmds 2026-10-28 v0.34 Utility functions of pdfTeX for LuaTeX (HO
 )
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.s
@@ -687,36 +701,36 @@ Package pdftexcmds Info: \pdfdraftmode found.
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
 Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
 )
-(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
-Package: nameref 2026-01-29 v2.58 Cross-referencing by name of section
+(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/nameref\nameref.sty
+Package: nameref 2026-11-03 v2.60 Cross-referencing by name of section
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
 Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettit
 lestring.sty
-Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+Package: gettitlestring 2026/10/27 v1.6a Cleanup title references (HO)
 )
-\c@section@level=\count326
+\c@section@level=\count316
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.s
 ty
 Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
 )
 )
-\@linkdim=\dimen280
-\Hy@linkcounter=\count327
-\Hy@pagecounter=\count328
+\@linkdim=\dimen272
+\Hy@linkcounter=\count317
+\Hy@pagecounter=\count318
  (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
-File: pd1enc.def 2026-04-24 v7.01q Hyperref: PDFDocEncoding definition (HO)
+File: pd1enc.def 2026-11-03 v7.01t Hyperref: PDFDocEncoding definition (HO)
 Now handling font encoding PD1 ...
 ... no UTF-8 mapping file for font encoding PD1
 ) (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
 Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
 )
-\Hy@SavedSpaceFactor=\count329
+\Hy@SavedSpaceFactor=\count319
  (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def
-File: puenc.def 2026-04-24 v7.01q Hyperref: PDF Unicode definition (HO)
+File: puenc.def 2026-11-03 v7.01t Hyperref: PDF Unicode definition (HO)
 Now handling font encoding PU ...
 ... no UTF-8 mapping file for font encoding PU
 )
@@ -727,9 +741,9 @@ Package hyperref Info: Plain pages OFF on input line 4214.
 Package hyperref Info: Backreferencing OFF on input line 4219.
 Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
 Package hyperref Info: Bookmarks ON on input line 4466.
-\c@Hy@tempcnt=\count330
+\c@Hy@tempcnt=\count320
 LaTeX Info: Redefining \url on input line 4805.
-\XeTeXLinkMargin=\dimen281
+\XeTeXLinkMargin=\dimen273
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
 Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
@@ -739,9 +753,9 @@ Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
 Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
 )
 ))
-\Fld@menulength=\count331
-\Field@Width=\dimen282
-\Fld@charsize=\dimen283
+\Fld@menulength=\count321
+\Field@Width=\dimen274
+\Fld@charsize=\dimen275
 Package hyperref Info: Hyper figures OFF on input line 6091.
 Package hyperref Info: Link nesting OFF on input line 6096.
 Package hyperref Info: Hyper index ON on input line 6099.
@@ -754,14 +768,14 @@ Package hyperref Info: PDF/A mode OFF on input line 6121.
 Package hyperref Warning: Option `pdfpagelabels' is turned off
 (hyperref)                because \thepage is undefined.
 
-\c@Item=\count332
-\c@Hfootnote=\count333
+\c@Item=\count322
+\c@Hfootnote=\count323
 )
 Package hyperref Info: Driver (autodetected): hpdftex.
  (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
-File: hpdftex.def 2026-04-24 v7.01q Hyperref driver for pdfTeX
-\Fld@listcount=\count334
-\c@bookmark@seq@number=\count335
+File: hpdftex.def 2026-11-03 v7.01t Hyperref driver for pdfTeX
+\Fld@listcount=\count324
+\c@bookmark@seq@number=\count325
 
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfil
 echeck.sty
@@ -776,44 +790,56 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 )
 \Hy@SectionHShift=\skip106
 )
-Package hyperref Info: Option `breaklinks' set `true' on input line 19.
-Package hyperref Info: Option `bookmarksopen' set `true' on input line 19.
- (Matihus_Molina_CV_EN.aux)
+Package hyperref Info: Option `colorlinks' set `true' on input line 16.
+Package hyperref Info: Option `breaklinks' set `true' on input line 26.
+Package hyperref Info: Option `bookmarksopen' set `true' on input line 26.
+LaTeX Font Info:    Trying to load font information for T1+lmr on input line 26
+.
+
+(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmr.fd
+File: t1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+(Matihus_Molina_CV_EN.aux)
 \openout1 = `Matihus_Molina_CV_EN.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 19.
-LaTeX Font Info:    ... okay on input line 19.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 19.
-LaTeX Font Info:    ... okay on input line 19.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 19.
-LaTeX Font Info:    ... okay on input line 19.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 19.
-LaTeX Font Info:    ... okay on input line 19.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 19.
-LaTeX Font Info:    ... okay on input line 19.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 19.
-LaTeX Font Info:    ... okay on input line 19.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 19.
-LaTeX Font Info:    ... okay on input line 19.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 19.
-LaTeX Font Info:    ... okay on input line 19.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 19.
-LaTeX Font Info:    ... okay on input line 19.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 26.
+LaTeX Font Info:    ... okay on input line 26.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 26.
+LaTeX Font Info:    ... okay on input line 26.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 26.
+LaTeX Font Info:    ... okay on input line 26.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 26.
+LaTeX Font Info:    ... okay on input line 26.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 26.
+LaTeX Font Info:    ... okay on input line 26.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 26.
+LaTeX Font Info:    ... okay on input line 26.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 26.
+LaTeX Font Info:    ... okay on input line 26.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 26.
+LaTeX Font Info:    ... okay on input line 26.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 26.
+LaTeX Font Info:    ... okay on input line 26.
+LaTeX Font Info:    Trying to load font information for T1+lmss on input line 2
+6.
 
+(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmss.fd
+File: t1lmss.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mk
 ii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count336
-\scratchdimen=\dimen284
-\scratchbox=\box71
-\nofMPsegments=\count337
-\nofMParguments=\count338
-\everyMPshowfont=\toks36
-\MPscratchCnt=\count339
-\MPscratchDim=\dimen285
-\MPnumerator=\count340
-\makeMPintoPDFobject=\count341
-\everyMPtoPDFconversion=\toks37
+\scratchcounter=\count326
+\scratchdimen=\dimen276
+\scratchbox=\box70
+\nofMPsegments=\count327
+\nofMParguments=\count328
+\everyMPshowfont=\toks35
+\MPscratchCnt=\count329
+\MPscratchDim=\dimen277
+\MPnumerator=\count330
+\makeMPintoPDFobject=\count331
+\everyMPtoPDFconversion=\toks36
 )
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-b
 ase.sty
@@ -825,13 +851,13 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 fg
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
-LaTeX Info: Redefining \microtypecontext on input line 19.
-Package microtype Info: Applying patch `item' on input line 19.
-Package microtype Info: Applying patch `toc' on input line 19.
-Package microtype Info: Applying patch `eqnum' on input line 19.
-Package microtype Info: Applying patch `footnote' on input line 19.
-Package microtype Info: Applying patch `verbatim' on input line 19.
-LaTeX Info: Redefining \microtypesetup on input line 19.
+LaTeX Info: Redefining \microtypecontext on input line 26.
+Package microtype Info: Applying patch `item' on input line 26.
+Package microtype Info: Applying patch `toc' on input line 26.
+Package microtype Info: Applying patch `eqnum' on input line 26.
+Package microtype Info: Applying patch `footnote' on input line 26.
+Package microtype Info: Applying patch `verbatim' on input line 26.
+LaTeX Info: Redefining \microtypesetup on input line 26.
 Package microtype Info: Generating PDF output.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
@@ -842,10 +868,11 @@ Package microtype Info: Patching command `\showhyphens'.
 Package microtype Info: No adjustment of tracking.
 Package microtype Info: No adjustment of interword spacing.
 Package microtype Info: No adjustment of character kerning.
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `lmss' (encoding: T1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
 
-(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-ppl.cfg
-File: mt-ppl.cfg 2005/11/16 v1.6 microtype config. file: Palatino (RS)
-)
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
 *geometry* verbose mode - [ preamble ] result:
@@ -854,15 +881,15 @@ File: mt-ppl.cfg 2005/11/16 v1.6 microtype config. file: Palatino (RS)
 * layout: <same size as paper>
 * layoutoffset:(h,v)=(0.0pt,0.0pt)
 * modes: 
-* h-part:(L,W,R)=(74.68848pt, 448.1309pt, 74.68849pt)
-* v-part:(T,H,B)=(84.50467pt, 633.78513pt, 126.75705pt)
+* h-part:(L,W,R)=(53.77351pt, 489.96083pt, 53.77353pt)
+* v-part:(T,H,B)=(60.84088pt, 692.9446pt, 91.26137pt)
 * \paperwidth=597.50787pt
 * \paperheight=845.04684pt
-* \textwidth=448.1309pt
-* \textheight=633.78513pt
-* \oddsidemargin=2.41849pt
-* \evensidemargin=2.41849pt
-* \topmargin=-24.76532pt
+* \textwidth=489.96083pt
+* \textheight=692.9446pt
+* \oddsidemargin=-18.49648pt
+* \evensidemargin=-18.49648pt
+* \topmargin=-48.42911pt
 * \headheight=12.0pt
 * \headsep=25.0pt
 * \topskip=11.0pt
@@ -880,357 +907,136 @@ File: mt-ppl.cfg 2005/11/16 v1.6 microtype config. file: Palatino (RS)
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-Package hyperref Info: Link coloring OFF on input line 19.
+Package hyperref Info: Link coloring ON on input line 26.
 (Matihus_Molina_CV_EN.out) (Matihus_Molina_CV_EN.out)
 \@outlinefile=\write4
 \openout4 = `Matihus_Molina_CV_EN.out'.
 
 \pagenumberwidth=\skip107
-LaTeX Font Info:    Trying to load font information for U+fontawesomefree1 on i
-nput line 20.
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <10.95> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 26.
+LaTeX Font Info:    Font shape `T1/lmss/b/n' in size <24.88> not available
+(Font)              Font shape `T1/lmss/bx/n' tried instead on input line 28.
+LaTeX Font Info:    Trying to load font information for U+fontawesome6free3 on 
+input line 28.
 
-(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome5\ufontaweso
-mefree1.fd)
-LaTeX Font Info:    Trying to load font information for TS1+qpl on input line 2
-0.
-
-(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/tex-gyre\ts1qpl.fd
-File: ts1qpl.fd 2009/09/25 v1.2 font definition file for TS1/qpl
-)
-LaTeX Font Info:    Trying to load font information for U+fontawesomebrands0 on
- input line 20.
-
-(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome5\ufontaweso
-mebrands0.fd)
-LaTeX Font Info:    Font shape `U/fontawesomebrands0/solid/n' in size <10> not 
-available
-(Font)              Font shape `U/fontawesomebrands0/regular/n' tried instead o
-n input line 20.
-
+(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome6\ufontaweso
+me6free3.fd)
 (C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg
 File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
 (RS)
 )
-LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <10.95> on input line 20.
-LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <8> on input line 20.
-LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <6> on input line 20.
+LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 2
+8.
 
-! Extra }, or forgotten $.
-<recently read> \egroup 
-                        
-l.34 ...ma, Per\'u}{}{Cumulative (CGPA): 15.19/20}
-                                                  
-I've deleted a group-closing symbol because it seems to be
-spurious, as in `$x}$'. But perhaps the } is legitimate and
-you forgot something else, as in `\hbox{$x}'. In such cases
-the way to recover is to insert both the forgotten and the
-deleted material, e.g., by typing `I$}'.
+(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/lm\ts1lmr.fd
+File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+LaTeX Font Info:    Trying to load font information for U+fontawesome6brands1 o
+n input line 28.
 
-! Missing $ inserted.
-<inserted text> 
-                $
-l.34 ...ma, Per\'u}{}{Cumulative (CGPA): 15.19/20}
-                                                  
-I've inserted something that you may have forgotten.
-(See the <inserted text> above.)
-With luck, this will get me unwedged. But if you
-really didn't forget anything, try typing `2' now; then
-my insertion and my current dilemma will both disappear.
+(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome6\ufontaweso
+me6brands1.fd)
+LaTeX Font Info:    Font shape `U/fontawesome6brands1/solid/n' in size <10> not
+ available
+(Font)              Font shape `U/fontawesome6brands1/regular/n' tried instead 
+on input line 28.
+LaTeX Font Info:    Trying to load font information for U+fontawesome6brands0 o
+n input line 28.
 
-! Missing } inserted.
-<inserted text> 
-                }
-l.34 ...ma, Per\'u}{}{Cumulative (CGPA): 15.19/20}
-                                                  
-I've inserted something that you may have forgotten.
-(See the <inserted text> above.)
-With luck, this will get me unwedged. But if you
-really didn't forget anything, try typing `2' now; then
-my insertion and my current dilemma will both disappear.
+(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome6\ufontaweso
+me6brands0.fd)
+LaTeX Font Info:    Font shape `U/fontawesome6brands0/solid/n' in size <10> not
+ available
+(Font)              Font shape `U/fontawesome6brands0/regular/n' tried instead 
+on input line 28.
+LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 2
+8.
 
-! Extra }, or forgotten $.
-<recently read> \egroup 
-                        
-l.35 ...ural Center LIDEMPER\'U}{Lima, Per\'u}{}{}
-                                                  
-I've deleted a group-closing symbol because it seems to be
-spurious, as in `$x}$'. But perhaps the } is legitimate and
-you forgot something else, as in `\hbox{$x}'. In such cases
-the way to recover is to insert both the forgotten and the
-deleted material, e.g., by typing `I$}'.
+(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/lm\ot1lmr.fd
+File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+LaTeX Font Info:    Trying to load font information for OML+lmm on input line 2
+8.
 
-! Missing $ inserted.
-<inserted text> 
-                $
-l.35 ...ural Center LIDEMPER\'U}{Lima, Per\'u}{}{}
-                                                  
-I've inserted something that you may have forgotten.
-(See the <inserted text> above.)
-With luck, this will get me unwedged. But if you
-really didn't forget anything, try typing `2' now; then
-my insertion and my current dilemma will both disappear.
+(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/lm\omllmm.fd
+File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 
+28.
 
-! Missing } inserted.
-<inserted text> 
-                }
-l.35 ...ural Center LIDEMPER\'U}{Lima, Per\'u}{}{}
-                                                  
-I've inserted something that you may have forgotten.
-(See the <inserted text> above.)
-With luck, this will get me unwedged. But if you
-really didn't forget anything, try typing `2' now; then
-my insertion and my current dilemma will both disappear.
+(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/lm\omslmsy.fd
+File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 
+28.
 
-! Extra }, or forgotten $.
-<recently read> \egroup 
-                        
-l.55 	\end{itemize}}
-                    
-I've deleted a group-closing symbol because it seems to be
-spurious, as in `$x}$'. But perhaps the } is legitimate and
-you forgot something else, as in `\hbox{$x}'. In such cases
-the way to recover is to insert both the forgotten and the
-deleted material, e.g., by typing `I$}'.
-
-! Missing $ inserted.
-<inserted text> 
-                $
-l.55 	\end{itemize}}
-                    
-I've inserted something that you may have forgotten.
-(See the <inserted text> above.)
-With luck, this will get me unwedged. But if you
-really didn't forget anything, try typing `2' now; then
-my insertion and my current dilemma will both disappear.
-
-! Missing } inserted.
-<inserted text> 
-                }
-l.55 	\end{itemize}}
-                    
-I've inserted something that you may have forgotten.
-(See the <inserted text> above.)
-With luck, this will get me unwedged. But if you
-really didn't forget anything, try typing `2' now; then
-my insertion and my current dilemma will both disappear.
-
-LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <7> on input line 55.
-LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <5> on input line 55.
-! Extra }, or forgotten $.
-<recently read> \egroup 
-                        
-l.62 	\end{itemize}}
-                    
-I've deleted a group-closing symbol because it seems to be
-spurious, as in `$x}$'. But perhaps the } is legitimate and
-you forgot something else, as in `\hbox{$x}'. In such cases
-the way to recover is to insert both the forgotten and the
-deleted material, e.g., by typing `I$}'.
-
-! Missing $ inserted.
-<inserted text> 
-                $
-l.62 	\end{itemize}}
-                    
-I've inserted something that you may have forgotten.
-(See the <inserted text> above.)
-With luck, this will get me unwedged. But if you
-really didn't forget anything, try typing `2' now; then
-my insertion and my current dilemma will both disappear.
-
-! Missing } inserted.
-<inserted text> 
-                }
-l.62 	\end{itemize}}
-                    
-I've inserted something that you may have forgotten.
-(See the <inserted text> above.)
-With luck, this will get me unwedged. But if you
-really didn't forget anything, try typing `2' now; then
-my insertion and my current dilemma will both disappear.
-
-! Extra }, or forgotten $.
-<recently read> \egroup 
-                        
-l.69 	\end{itemize}}
-                    
-I've deleted a group-closing symbol because it seems to be
-spurious, as in `$x}$'. But perhaps the } is legitimate and
-you forgot something else, as in `\hbox{$x}'. In such cases
-the way to recover is to insert both the forgotten and the
-deleted material, e.g., by typing `I$}'.
-
-! Missing $ inserted.
-<inserted text> 
-                $
-l.69 	\end{itemize}}
-                    
-I've inserted something that you may have forgotten.
-(See the <inserted text> above.)
-With luck, this will get me unwedged. But if you
-really didn't forget anything, try typing `2' now; then
-my insertion and my current dilemma will both disappear.
-
-! Missing } inserted.
-<inserted text> 
-                }
-l.69 	\end{itemize}}
-                    
-I've inserted something that you may have forgotten.
-(See the <inserted text> above.)
-With luck, this will get me unwedged. But if you
-really didn't forget anything, try typing `2' now; then
-my insertion and my current dilemma will both disappear.
-
-[1
+(C:\Users\Matiu\AppData\Local\Programs\MiKTeX\tex/latex/lm\omxlmex.fd
+File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <10.95> on input line 28.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <8> on input line 28.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <6> on input line 28.
+LaTeX Font Info:    Font shape `T1/lmss/b/n' in size <14.4> not available
+(Font)              Font shape `T1/lmss/bx/n' tried instead on input line 30.
+LaTeX Font Info:    Font shape `T1/lmss/b/n' in size <10.95> not available
+(Font)              Font shape `T1/lmss/bx/n' tried instead on input line 31.
+LaTeX Font Info:    Font shape `T1/lmss/b/n' in size <10> not available
+(Font)              Font shape `T1/lmss/bx/n' tried instead on input line 35.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <10> on input line 54.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <7> on input line 54.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <5> on input line 54.
+ [1
 
 {C:/Users/Matiu/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/Mati
-u/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/tex-gyre/q-ec.enc}{C:/Users/Mat
-iu/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5free1.enc}{C:/
-Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/tex-gyre/q-ts1.enc}{C
-:/Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5bra
-nds0.enc}{C:/Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawes
-ome5/fa5free0.enc}]
-! Extra }, or forgotten $.
-<recently read> \egroup 
-                        
-l.77 ...est in pursuing a master's degree abroad.}
-                                                  
-I've deleted a group-closing symbol because it seems to be
-spurious, as in `$x}$'. But perhaps the } is legitimate and
-you forgot something else, as in `\hbox{$x}'. In such cases
-the way to recover is to insert both the forgotten and the
-deleted material, e.g., by typing `I$}'.
-
-! Missing $ inserted.
-<inserted text> 
-                $
-l.77 ...est in pursuing a master's degree abroad.}
-                                                  
-I've inserted something that you may have forgotten.
-(See the <inserted text> above.)
-With luck, this will get me unwedged. But if you
-really didn't forget anything, try typing `2' now; then
-my insertion and my current dilemma will both disappear.
-
-! Missing } inserted.
-<inserted text> 
-                }
-l.77 ...est in pursuing a master's degree abroad.}
-                                                  
-I've inserted something that you may have forgotten.
-(See the <inserted text> above.)
-With luck, this will get me unwedged. But if you
-really didn't forget anything, try typing `2' now; then
-my insertion and my current dilemma will both disappear.
-
-! Extra }, or forgotten $.
-<recently read> \egroup 
-                        
-l.79 ... modeling via Lane--Emden type equations.}
-                                                  
-I've deleted a group-closing symbol because it seems to be
-spurious, as in `$x}$'. But perhaps the } is legitimate and
-you forgot something else, as in `\hbox{$x}'. In such cases
-the way to recover is to insert both the forgotten and the
-deleted material, e.g., by typing `I$}'.
-
-! Missing $ inserted.
-<inserted text> 
-                $
-l.79 ... modeling via Lane--Emden type equations.}
-                                                  
-I've inserted something that you may have forgotten.
-(See the <inserted text> above.)
-With luck, this will get me unwedged. But if you
-really didn't forget anything, try typing `2' now; then
-my insertion and my current dilemma will both disappear.
-
-! Missing } inserted.
-<inserted text> 
-                }
-l.79 ... modeling via Lane--Emden type equations.}
-                                                  
-I've inserted something that you may have forgotten.
-(See the <inserted text> above.)
-With luck, this will get me unwedged. But if you
-really didn't forget anything, try typing `2' now; then
-my insertion and my current dilemma will both disappear.
-
-! Extra }, or forgotten $.
-<recently read> \egroup 
-                        
-l.81 ...ing to the test, excelling in pre-school.}
-                                                  
-I've deleted a group-closing symbol because it seems to be
-spurious, as in `$x}$'. But perhaps the } is legitimate and
-you forgot something else, as in `\hbox{$x}'. In such cases
-the way to recover is to insert both the forgotten and the
-deleted material, e.g., by typing `I$}'.
-
-! Missing $ inserted.
-<inserted text> 
-                $
-l.81 ...ing to the test, excelling in pre-school.}
-                                                  
-I've inserted something that you may have forgotten.
-(See the <inserted text> above.)
-With luck, this will get me unwedged. But if you
-really didn't forget anything, try typing `2' now; then
-my insertion and my current dilemma will both disappear.
-
-! Missing } inserted.
-<inserted text> 
-                }
-l.81 ...ing to the test, excelling in pre-school.}
-                                                  
-I've inserted something that you may have forgotten.
-(See the <inserted text> above.)
-With luck, this will get me unwedged. But if you
-really didn't forget anything, try typing `2' now; then
-my insertion and my current dilemma will both disappear.
-
-[2] (Matihus_Molina_CV_EN.aux)
+u/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ec.enc}{C:/Users/Matiu/Ap
+pData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome6/fa6free3_solid.enc}{C:
+/Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ts1.enc}{C:/Us
+ers/Matiu/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome6/fa6free1_r
+egular.enc}{C:/Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontaw
+esome6/fa6brands1.enc}{C:/Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/enc/d
+vips/fontawesome6/fa6brands0.enc}{C:/Users/Matiu/AppData/Local/Programs/MiKTeX/
+fonts/enc/dvips/lm/lm-rm.enc}{C:/Users/Matiu/AppData/Local/Programs/MiKTeX/font
+s/enc/dvips/lm/lm-mathsy.enc}] [2{C:/Users/Matiu/AppData/Local/Programs/MiKTeX/
+fonts/enc/dvips/lm/lm-mathit.enc}] (Matihus_Molina_CV_EN.aux)
  ***********
-LaTeX2e <2026-06-01>
-L3 programming layer <2026-05-26>
+LaTeX2e <2026-11-01>
+L3 programming layer <2026-09-09>
  ***********
-
-
-Package rerunfilecheck Warning: File `Matihus_Molina_CV_EN.out' has changed.
-(rerunfilecheck)                Rerun to get outlines right
-(rerunfilecheck)                or use package `bookmark'.
-
-Package rerunfilecheck Info: Checksums for `Matihus_Molina_CV_EN.out':
-(rerunfilecheck)             Before: E9133F1A6F7FD2DC602BF4E4598C4CA8;1144
-(rerunfilecheck)             After:  C8F58AFB473AD08F661EBDA21737D9FF;1135.
+Package rerunfilecheck Info: File `Matihus_Molina_CV_EN.out' has not changed.
+(rerunfilecheck)             Checksum: 1756195953EEE8BA92F9BCA1B8049A63;1274.
  ) 
 Here is how much of TeX's memory you used:
- 26457 strings out of 467508
- 512761 string characters out of 5408759
- 935451 words of memory out of 5000000
- 55224 multiletter control sequences out of 15000+600000
- 664713 words of font info for 89 fonts, out of 8000000 for 9000
+ 27586 strings out of 467309
+ 545199 string characters out of 5402792
+ 948602 words of memory out of 5000000
+ 56466 multiletter control sequences out of 15000+600000
+ 697371 words of font info for 130 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 129i,12n,136p,1019b,460s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<C:/Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/type1/public/fontawesome5
-/FontAwesome5Brands-Regular.pfb><C:/Users/Matiu/AppData/Local/Programs/MiKTeX/f
-onts/type1/public/fontawesome5/FontAwesome5Free-Regular.pfb><C:/Users/Matiu/App
-Data/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/
-Matiu/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C
-:/Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7
-.pfb><C:/Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/type1/public/tex-gyre/
-qplb.pfb><C:/Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/type1/public/tex-g
-yre/qplr.pfb><C:/Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/type1/public/t
-ex-gyre/qplri.pfb>
-Output written on Matihus_Molina_CV_EN.pdf (2 pages, 258929 bytes).
+ 137i,12n,136p,1019b,463s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<C:/Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/type1/public/fontawesome6
+/FontAwesome6Brands-Regular.pfb><C:/Users/Matiu/AppData/Local/Programs/MiKTeX/f
+onts/type1/public/fontawesome6/FontAwesome6Free-Regular.pfb><C:/Users/Matiu/App
+Data/Local/Programs/MiKTeX/fonts/type1/public/fontawesome6/FontAwesome6Free-Sol
+id.pfb><C:/Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi
+10.pfb><C:/Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi
+7.pfb><C:/Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr10
+.pfb><C:/Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr8.p
+fb><C:/Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmss10.p
+fb><C:/Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmss8.pf
+b><C:/Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmssbx10.
+pfb><C:/Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsso10
+.pfb><C:/Users/Matiu/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy10
+.pfb>
+Output written on Matihus_Molina_CV_EN.pdf (2 pages, 216894 bytes).
 PDF statistics:
- 116 PDF objects out of 1000 (max. 8388607)
- 12 named destinations out of 1000 (max. 500000)
- 25685 words of extra memory for PDF output out of 29859 (max. 10000000)
+ 133 PDF objects out of 1000 (max. 8388607)
+ 10 named destinations out of 1000 (max. 500000)
+ 38981 words of extra memory for PDF output out of 42996 (max. 10000000)
 
